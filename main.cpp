@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
-int main (){
-	cout<<"change2"<<endl;
+int main (){	
+	cout<<"success"<<endl;
+
 	return 0;
 }
